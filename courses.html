@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPA·AP 프로그램 | 노벨프렙</title>
+<meta name="description" content="AP Chemistry, 원장이 직접 가르칩니다. 화학 석사, 25년 경력. SAT · AP · 미국대학 입시 컨설팅. 강남 역삼 노벨프렙.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#111;line-height:1.65;background:#fff}
+img{max-width:100%}
+.nav{position:sticky;top:0;z-index:10;background:#0f2a4a;display:flex;flex-wrap:wrap;justify-content:center;gap:2px;padding:10px 8px}
+.nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;border-radius:999px}
+.nav a:hover{color:#fff;text-decoration:underline}
+.hero{max-width:980px;margin:0 auto;padding:56px 22px 36px;text-align:center}
+.hero .small{font-size:14px;letter-spacing:3px;color:#0f2a4a;font-weight:700}
+.hero h1{font-size:clamp(32px,6vw,54px);color:#0f2a4a;margin:12px 0 8px;line-height:1.2}
+.hero .ko{font-size:clamp(16px,2.5vw,20px);color:#333}
+.hero .sub{margin-top:14px;color:#42536b}
+.hero .stats{margin-top:18px;font-weight:700;color:#0f2a4a}
+.hero figure{margin-top:28px}
+.hero figure img{width:100%;height:auto;border-radius:14px;display:block}
+section{max-width:980px;margin:0 auto;padding:48px 22px;border-top:1px solid #e3e8f0}
+h2{font-size:clamp(24px,4vw,34px);color:#0f2a4a;line-height:1.25}
+h2 .ko{display:block;font-size:17px;color:#42536b;margin-top:6px;font-weight:700}
+.lead{margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-top:20px}
+.card{border:1px solid #e3e8f0;border-radius:14px;padding:22px;background:#fff}
+.card h3{color:#0f2a4a;margin-bottom:8px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px;margin-top:20px}
+.photos img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:block}
+figure{margin:0}
+figcaption{text-align:center;color:#5b6b82;font-size:14px;margin-top:8px}
+.evidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;margin-top:20px;justify-items:center}
+.evidence figure{max-width:340px;width:100%}
+.evidence img{width:100%;height:auto;border:1px solid #e3e8f0;border-radius:12px;display:block}
+.booklist{max-width:640px;margin:20px auto 0}
+.booklist img{width:100%;height:auto;border:1px solid #e3e8f0;border-radius:12px;display:block}
+.course-cat{margin-top:14px;border:1px solid #e3e8f0;border-radius:14px;padding:6px 18px 18px}
+.course-cat summary{cursor:pointer;font-size:19px;font-weight:700;color:#0f2a4a;padding:12px 0}
+.course .ko{color:#42536b;margin-top:6px}
+.badges{margin-top:10px}
+.badge{display:inline-block;font-size:12px;font-weight:700;border:1px solid #c9d4e4;color:#42536b;border-radius:999px;padding:2px 10px;margin:2px 4px 2px 0}
+.badge.taught{background:#0f2a4a;border-color:#0f2a4a;color:#fff;text-decoration:none}
+.steps{margin:20px 0 0 20px}
+.steps li{margin:8px 0}
+.records{columns:2;column-gap:36px;margin:20px 0 0 20px;font-size:15px}
+.records li{margin:5px 0;break-inside:avoid}
+@media(max-width:640px){.records{columns:1}}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px;margin-top:20px}
+.news h3{color:#0f2a4a;margin-bottom:12px}
+.news ul{list-style:none}
+.news li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #e3e8f0;font-size:15px}
+.news a{color:#111;text-decoration:none}
+.news a:hover{color:#0f2a4a;text-decoration:underline}
+.news .date{color:#5b6b82;white-space:nowrap}
+.cta{background:#0f2a4a;color:#fff;text-align:center;max-width:none}
+.cta .inner{max-width:980px;margin:0 auto}
+.cta h2,.cta h2 .ko{color:#fff}
+.btn{display:inline-block;margin:10px 6px 0;padding:14px 28px;border-radius:999px;background:#fff;color:#0f2a4a;font-weight:700;text-decoration:none;border:2px solid #fff}
+.btn.alt{background:#0f2a4a;color:#fff;border:2px solid #fff}
+footer{text-align:center;padding:34px 20px 110px;color:#5b6b82;font-size:14px}
+.fixed{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0f2a4a}
+.fixed a{flex:1;text-align:center;padding:16px;color:#fff;text-decoration:none;font-weight:700}
+.fixed a:last-child{background:#fff;color:#0f2a4a;border-top:1px solid #0f2a4a}
+a{color:#0f2a4a}
+</style>
+</head>
+<body>
+<nav class="nav">
+<a href="index.html">홈</a>
+<a href="courses.html">GPA·AP 프로그램</a>
+<a href="sat.html">SAT 프로그램</a>
+<a href="consulting.html">미국대학 입시 컨설팅</a>
+<a href="teachers.html">강사 소개</a>
+<a href="nnc.html">Nobel Novel Club</a>
+<a href="contact.html">학원 위치</a>
+</nav>
+<section id="courses">
+<h2>GPA · AP Program<span class="ko">GPA·AP 프로그램</span></h2>
+<p class="lead">학교 GPA 관리와 AP 전 과목, SAT를 안내합니다. <strong>수업 상담 가능</strong> 표시가 있는 과목은 담당 강사가 있는 과목입니다.</p>
+<p>We do not currently offer a class in subjects without the badge. We can still help you decide whether to take them and how they fit your plan.<br>표시가 없는 과목은 현재 수업을 운영하지 않습니다. 과목 선택과 전체 계획 상담은 가능합니다.</p>
+<details class="course-cat" open><summary>SAT</summary><div class="grid"><div class="card course"><h3>SAT (Reading and Writing · Math)</h3><p>The SAT is a digital, adaptive test used for U.S. college admissions. Reading and Writing has 54 questions in 64 minutes, and Math has 44 questions in 70 minutes. Each section is divided into two modules, and the second module adjusts to the student's performance in the first. The total score is 400 to 1600.</p><p class="ko">SAT는 미국 대학 입시에 쓰는 디지털 적응형 시험입니다. Reading and Writing 54문항 64분, Math 44문항 70분입니다. 각 영역은 두 모듈로 나뉘고, 첫 모듈 결과에 따라 두 번째 모듈 난이도가 달라집니다. 총점은 400점에서 1600점입니다.</p><p class="ko">노벨프렙에서는 Mick Woo 선생님과 Mitchell 선생님이 Reading and Writing을, 김윤수 선생님이 Math를 담당합니다. 방학 특강과 시험 있는 달 수업을 운영하며, 실전 모의고사와 오답 분석을 함께 합니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p><p class="ko"><a href="https://blog.naver.com/ssprep0821/224503351729" target="_blank" rel="noopener">2026-27 SAT 시험 일정, 한국 응시 날짜 보기</a></p></div></div></details>
+<details class="course-cat" open><summary>Sciences</summary><div class="grid"><div class="card course"><h3>AP Chemistry</h3><p>Introductory college chemistry: atomic structure, bonding, reactions, kinetics, equilibrium, acids and bases, and thermodynamics.</p><p class="ko">원자 구조, 결합, 반응, 반응 속도, 평형, 산과 염기, 열역학을 다루는 대학 기초 화학입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Physics 1: Algebra-Based</h3><p>Algebra-based mechanics: motion, forces, energy, momentum, and rotation.</p><p class="ko">대수 기반 역학으로, 운동, 힘, 에너지, 운동량, 회전을 다룹니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Physics 2: Algebra-Based</h3><p>Algebra-based fluids, thermodynamics, electricity, magnetism, optics, and modern physics.</p><p class="ko">유체, 열역학, 전기와 자기, 광학, 현대물리를 대수 기반으로 다룹니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Physics C: Mechanics</h3><p>Calculus-based mechanics for students heading toward engineering and physical science.</p><p class="ko">공학과 물리 계열을 준비하는 학생을 위한 미적분 기반 역학입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Physics C: Electricity and Magnetism</h3><p>Calculus-based electricity and magnetism: fields, circuits, and electromagnetic induction.</p><p class="ko">전기장과 자기장, 회로, 전자기 유도를 미적분 기반으로 다룹니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div><div class="card course"><h3>AP Biology</h3><p>College-level biology: cells, genetics, evolution, and ecology, learned through data and experiments.</p><p class="ko">세포, 유전, 진화, 생태를 자료 분석과 실험 근거로 배우는 대학 수준 생물입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span></p></div>
+<div class="card course"><h3>AP Environmental Science</h3><p>How natural systems work and how human activity affects them, using data and case studies.</p><p class="ko">자연 시스템의 작동과 인간 활동의 영향을 자료와 사례로 분석하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+</div></details>
+<details class="course-cat"><summary>Math and Computer Science</summary><div class="grid"><div class="card course"><h3>AP Precalculus</h3><p>Functions and modeling that prepare students for calculus: polynomial, exponential, logarithmic, and trigonometric.</p><p class="ko">다항, 지수, 로그, 삼각함수와 모델링으로 미적분을 준비하는 과목입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Calculus AB</h3><p>Limits, derivatives, and integrals, with applications to real quantities.</p><p class="ko">극한, 미분, 적분과 그 응용을 다루는 대학 미적분 첫 과정입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Calculus BC</h3><p>Everything in AB, plus series, parametric and polar functions, and more integration techniques.</p><p class="ko">AB 범위에 급수, 매개변수·극좌표 함수, 적분 기법을 더한 과정입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Statistics</h3><p>Collecting data, describing patterns, probability, and drawing conclusions with evidence.</p><p class="ko">자료 수집과 요약, 확률, 근거를 갖춘 결론 도출을 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span> <a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Computer Science A</h3><p>Programming in Java: objects, data structures, and problem solving with code.</p><p class="ko">Java로 객체, 자료구조, 코드 기반 문제 해결을 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+<div class="card course"><h3>AP Computer Science Principles</h3><p>How computing works: the internet, data, algorithms, and the impact of technology, with a creative project.</p><p class="ko">인터넷, 데이터, 알고리즘과 기술의 영향을 배우고 창작 프로젝트를 제출하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div></div></details>
+<details class="course-cat"><summary>English</summary><div class="grid"><div class="card course"><h3>AP English Language and Composition</h3><p>Reading nonfiction closely and writing arguments that use evidence well.</p><p class="ko">비문학 글을 정밀하게 읽고, 근거를 갖춘 주장을 쓰는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP English Literature and Composition</h3><p>Reading fiction, poetry, and drama closely and writing about how texts create meaning.</p><p class="ko">소설, 시, 희곡을 정밀하게 읽고 작품의 의미 형성을 분석해 쓰는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div></div></details>
+<details class="course-cat"><summary>History and Social Sciences</summary><div class="grid"><div class="card course"><h3>AP United States Government and Politics</h3><p>The U.S. Constitution, institutions, parties, elections, and how policy is made.</p><p class="ko">미국 헌법과 제도, 정당과 선거, 정책 결정 과정을 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP United States History</h3><p>U.S. history from early contact to the present, argued from documents and evidence.</p><p class="ko">초기 접촉부터 현재까지 미국사를 문서와 근거로 논증하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP World History: Modern</h3><p>World history from about 1200 to the present: empires, trade, revolutions, and globalization.</p><p class="ko">1200년경부터 현재까지 제국, 무역, 혁명, 세계화를 다루는 세계사 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div><div class="card course"><h3>AP Comparative Government and Politics</h3><p>How different countries govern: comparing political systems, institutions, and change.</p><p class="ko">여러 나라의 정치 체제와 제도를 비교하며 통치 방식을 분석하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span> <a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Macroeconomics</h3><p>The whole economy: growth, unemployment, inflation, and government and central bank policy.</p><p class="ko">경제 성장, 실업, 물가, 정부와 중앙은행 정책을 다루는 거시경제 과목입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span> <a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP Microeconomics</h3><p>Individual markets: supply and demand, firms, competition, and market failure.</p><p class="ko">수요와 공급, 기업, 경쟁, 시장 실패를 다루는 미시경제 과목입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span> <a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AP African American Studies</h3><p>The history, culture, and contributions of African Americans, studied through primary sources and a research project.</p><p class="ko">아프리카계 미국인의 역사와 문화를 1차 자료와 연구 프로젝트로 공부하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+<div class="card course"><h3>AP European History</h3><p>European history from about 1450 to the present, argued from historical evidence.</p><p class="ko">1450년경부터 현재까지 유럽사를 사료 근거로 논증하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+<div class="card course"><h3>AP Human Geography</h3><p>How people organize space: population, cities, culture, agriculture, and industry.</p><p class="ko">인구, 도시, 문화, 농업, 산업 등 인간이 공간을 조직하는 방식을 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+<div class="card course"><h3>AP Psychology</h3><p>How the mind works: learning, memory, development, personality, and mental health, based on research.</p><p class="ko">학습, 기억, 발달, 성격, 정신 건강을 연구 근거로 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+</div></details>
+<details class="course-cat"><summary>World Languages and Cultures</summary><div class="grid"><div class="card course"><h3>AP Chinese Language and Culture</h3><p>Mandarin communication and Chinese culture through listening, reading, speaking, and writing tasks.</p><p class="ko">듣기, 읽기, 말하기, 쓰기 과제로 중국어 의사소통과 문화를 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div>
+<div class="card course"><h3>AP French Language and Culture</h3><p>French communication and Francophone culture through listening, reading, speaking, and writing tasks.</p><p class="ko">듣기, 읽기, 말하기, 쓰기 과제로 프랑스어 의사소통과 문화를 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div>
+<div class="card course"><h3>AP German Language and Culture</h3><p>German communication and German-speaking cultures through listening, reading, speaking, and writing tasks.</p><p class="ko">듣기, 읽기, 말하기, 쓰기 과제로 독일어 의사소통과 문화를 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div>
+<div class="card course"><h3>AP Italian Language and Culture</h3><p>Italian communication and Italian culture through listening, reading, speaking, and writing tasks.</p><p class="ko">듣기, 읽기, 말하기, 쓰기 과제로 이탈리아어 의사소통과 문화를 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div>
+<div class="card course"><h3>AP Japanese Language and Culture</h3><p>Japanese communication and Japanese culture through listening, reading, speaking, and writing tasks.</p><p class="ko">듣기, 읽기, 말하기, 쓰기 과제로 일본어 의사소통과 문화를 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div>
+<div class="card course"><h3>AP Latin</h3><p>Reading Latin prose and poetry in the original, with attention to language, style, and context.</p><p class="ko">라틴어 산문과 시를 원문으로 읽으며 언어와 문체, 맥락을 분석하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+<div class="card course"><h3>AP Spanish Language and Culture</h3><p>Spanish communication and Spanish-speaking cultures through listening, reading, speaking, and writing tasks.</p><p class="ko">듣기, 읽기, 말하기, 쓰기 과제로 스페인어 의사소통과 문화를 배우는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div>
+<div class="card course"><h3>AP Spanish Literature and Culture</h3><p>Reading major works of Spanish and Latin American literature and writing literary analysis in Spanish.</p><p class="ko">스페인과 라틴아메리카 문학 작품을 읽고 스페인어로 분석 글을 쓰는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div></div></details>
+<details class="course-cat"><summary>Arts</summary><div class="grid"><div class="card course"><h3>AP 2-D Art and Design</h3><p>A portfolio of two-dimensional work showing inquiry, practice, and revision.</p><p class="ko">탐구, 연습, 수정을 보여 주는 2차원 작품 포트폴리오 과목입니다.</p><p class="badges"><span class="badge">포트폴리오 제출만</span></p></div>
+<div class="card course"><h3>AP 3-D Art and Design</h3><p>A portfolio of three-dimensional work showing inquiry, practice, and revision.</p><p class="ko">탐구, 연습, 수정을 보여 주는 3차원 작품 포트폴리오 과목입니다.</p><p class="badges"><span class="badge">포트폴리오 제출만</span></p></div>
+<div class="card course"><h3>AP Drawing</h3><p>A portfolio of drawings showing mark-making, inquiry, and development over time.</p><p class="ko">드로잉의 표현, 탐구, 발전 과정을 보여 주는 포트폴리오 과목입니다.</p><p class="badges"><span class="badge">포트폴리오 제출만</span></p></div>
+<div class="card course"><h3>AP Art History</h3><p>Art from prehistory to the present, analyzed in its historical and cultural context.</p><p class="ko">선사 시대부터 현재까지 미술을 역사·문화 맥락에서 분석하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+<div class="card course"><h3>AP Music Theory</h3><p>How music is built: notation, harmony, melody, and listening analysis.</p><p class="ko">악보, 화성, 선율, 청음 분석으로 음악의 구조를 배우는 과목입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span></p></div></div></details>
+<details class="course-cat"><summary>AP Capstone</summary><div class="grid"><div class="card course"><h3>AP Seminar</h3><p>Researching real-world issues from multiple perspectives and presenting evidence-based arguments.</p><p class="ko">실제 쟁점을 여러 관점에서 조사하고 근거 기반 주장을 발표하는 과목입니다.</p><p class="badges"><span class="badge">Fully Digital + Portfolio</span></p></div>
+<div class="card course"><h3>AP Research</h3><p>A year-long independent research project, written up as an academic paper and defended orally.</p><p class="ko">1년간 독립 연구를 수행해 논문으로 쓰고 구두로 방어하는 과목입니다.</p><p class="badges"><span class="badge">포트폴리오 제출만</span></p></div></div></details>
+<details class="course-cat"><summary>AP Career Kickstart — 2026-27 새 과목</summary><div class="grid"><div class="card course"><h3>AP Business with Personal Finance</h3><p>How businesses operate and how to manage personal money: budgeting, saving, credit, and investing basics. New in 2026-27.</p><p class="ko">기업 운영과 개인 재무(예산, 저축, 신용, 투자 기초)를 배우는 2026-27 새 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div>
+<div class="card course"><h3>AP Cybersecurity</h3><p>How digital systems are attacked and defended: risk, vulnerabilities, and detection. New in 2026-27.</p><p class="ko">디지털 시스템의 공격과 방어, 위험과 취약점, 탐지를 배우는 2026-27 새 과목입니다.</p><p class="badges"><span class="badge">Fully Digital</span></p></div></div></details>
+<details class="course-cat"><summary>노벨프렙 수업·상담 (AP 외)</summary><div class="grid"><div class="card course"><h3>Honors · IB · IGCSE Chemistry</h3><p>School chemistry courses taught by the director, aligned with each school&#x27;s curriculum.</p><p class="ko">학교 교육과정에 맞춰 원장이 직접 가르치는 화학 수업입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>ACT Reading · English</h3><p>ACT reading and English preparation with a teacher who has taught SAT and ACT reading and writing since 2009.</p><p class="ko">2009년부터 SAT·ACT 읽기와 쓰기를 가르쳐 온 강사의 ACT 수업입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>AMC</h3><p>Competition math preparation beyond the school curriculum.</p><p class="ko">학교 범위를 넘는 경시 수학 준비 수업입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>미국대학 입시 컨설팅</h3><p>College list, application strategy, and essay feedback from teachers who have taught AP History and college application courses.</p><p class="ko">대학 선정, 지원 전략, 에세이 첨삭을 AP History와 대학 지원 수업을 가르쳐 온 강사가 맡습니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>Nobel Novel Club (NNC)</h3><p>Reading Newbery Medal winners together, discussing and writing about each book.</p><p class="ko">Newbery Medal 수상작을 함께 읽고 토론하고 쓰는 북클럽입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div></div></details>
+
+<h3 style="margin-top:36px;color:#0f2a4a">학생이 풀고, 원장이 채점합니다</h3>
+<p class="lead">학생이 푼 시험지를 원장이 직접 채점하고, 틀린 이유를 표시해 돌려줍니다.</p>
+<div class="photos">
+<img src="images/graded1.png" alt="원장이 채점한 학생 시험지" style="height:auto">
+<img src="images/graded2.png" alt="원장이 채점한 학생 시험지" style="height:auto">
+</div>
+</section>
+<footer>
+노벨프렙 (노벨 학원)<br>
+서울 강남구 논현로 404 정안빌딩 3층 303호<br>
+전화 010-9789-0820 · 인스타그램 @nobel_prep
+</footer>
+
+<div class="fixed">
+<a href="tel:01097890820">전화 상담</a>
+<a href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">카카오톡 상담</a>
+</div>
+</body>
+</html>
