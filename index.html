@@ -11,9 +11,9 @@ body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
 img{max-width:100%}
 .nav{position:sticky;top:0;z-index:10;background:#0f2a4a;display:flex;flex-wrap:wrap;justify-content:center;gap:2px;padding:10px 8px}
 .nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;border-radius:999px}
-.nav a:hover{color:#c9a227}
+.nav a:hover{color:#fff;text-decoration:underline}
 .hero{max-width:980px;margin:0 auto;padding:56px 22px 36px;text-align:center}
-.hero .small{font-size:14px;letter-spacing:3px;color:#c9a227;font-weight:700}
+.hero .small{font-size:14px;letter-spacing:3px;color:#0f2a4a;font-weight:700}
 .hero h1{font-size:clamp(32px,6vw,54px);color:#0f2a4a;margin:12px 0 8px;line-height:1.2}
 .hero .ko{font-size:clamp(16px,2.5vw,20px);color:#333}
 .hero .sub{margin-top:14px;color:#42536b}
@@ -41,7 +41,7 @@ figcaption{text-align:center;color:#5b6b82;font-size:14px;margin-top:8px}
 .course .ko{color:#42536b;margin-top:6px}
 .badges{margin-top:10px}
 .badge{display:inline-block;font-size:12px;font-weight:700;border:1px solid #c9d4e4;color:#42536b;border-radius:999px;padding:2px 10px;margin:2px 4px 2px 0}
-.badge.taught{background:#c9a227;border-color:#c9a227;color:#fff}
+.badge.taught{background:#0f2a4a;border-color:#0f2a4a;color:#fff;text-decoration:none}
 .steps{margin:20px 0 0 20px}
 .steps li{margin:8px 0}
 .records{columns:2;column-gap:36px;margin:20px 0 0 20px;font-size:15px}
@@ -52,30 +52,28 @@ figcaption{text-align:center;color:#5b6b82;font-size:14px;margin-top:8px}
 .news ul{list-style:none}
 .news li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #e3e8f0;font-size:15px}
 .news a{color:#111;text-decoration:none}
-.news a:hover{color:#c9a227}
+.news a:hover{color:#0f2a4a;text-decoration:underline}
 .news .date{color:#5b6b82;white-space:nowrap}
 .cta{background:#0f2a4a;color:#fff;text-align:center;max-width:none}
 .cta .inner{max-width:980px;margin:0 auto}
 .cta h2,.cta h2 .ko{color:#fff}
-.btn{display:inline-block;margin:10px 6px 0;padding:14px 28px;border-radius:999px;background:#c9a227;color:#fff;font-weight:700;text-decoration:none}
-.btn.alt{background:#fff;color:#0f2a4a}
+.btn{display:inline-block;margin:10px 6px 0;padding:14px 28px;border-radius:999px;background:#fff;color:#0f2a4a;font-weight:700;text-decoration:none;border:2px solid #fff}
+.btn.alt{background:#0f2a4a;color:#fff;border:2px solid #fff}
 footer{text-align:center;padding:34px 20px 110px;color:#5b6b82;font-size:14px}
 .fixed{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0f2a4a}
 .fixed a{flex:1;text-align:center;padding:16px;color:#fff;text-decoration:none;font-weight:700}
-.fixed a:last-child{background:#c9a227}
+.fixed a:last-child{background:#fff;color:#0f2a4a;border-top:1px solid #0f2a4a}
 a{color:#0f2a4a}
 </style>
 </head>
 <body>
 <nav class="nav">
-<a href="#courses">과목 소개</a>
+<a href="#courses">GPA·AP 프로그램</a>
 <a href="#sat">SAT 프로그램</a>
 <a href="#consulting">미국대학 입시 컨설팅</a>
-<a href="#essay">Essay 첨삭</a>
+<a href="#teachers">강사 소개</a>
 <a href="#nnc">Nobel Novel Club</a>
-<a href="#teachers">수업 방식 · 강사 소개</a>
-<a href="#evidence">실제 증거 · 최신 소식</a>
-<a href="#contact">상담 안내 · 학원 위치</a>
+<a href="#contact">학원 위치</a>
 </nav>
 
 <header class="hero">
@@ -89,8 +87,8 @@ a{color:#0f2a4a}
 </header>
 
 <section id="courses">
-<h2>Course Guide<span class="ko">과목 소개</span></h2>
-<p class="lead">AP 전 과목과 SAT를 안내합니다. <strong>수업 상담 가능</strong> 표시가 있는 과목은 담당 강사가 있는 과목입니다.</p>
+<h2>GPA · AP Program<span class="ko">GPA·AP 프로그램</span></h2>
+<p class="lead">학교 GPA 관리와 AP 전 과목, SAT를 안내합니다. <strong>수업 상담 가능</strong> 표시가 있는 과목은 담당 강사가 있는 과목입니다.</p>
 <p>We do not currently offer a class in subjects without the badge. We can still help you decide whether to take them and how they fit your plan.<br>표시가 없는 과목은 현재 수업을 운영하지 않습니다. 과목 선택과 전체 계획 상담은 가능합니다.</p>
 <details class="course-cat" open><summary>SAT</summary><div class="grid"><div class="card course"><h3>SAT (Reading and Writing · Math)</h3><p>The SAT is a digital, adaptive test used for U.S. college admissions. Reading and Writing has 54 questions in 64 minutes, and Math has 44 questions in 70 minutes. Each section is divided into two modules, and the second module adjusts to the student's performance in the first. The total score is 400 to 1600.</p><p class="ko">SAT는 미국 대학 입시에 쓰는 디지털 적응형 시험입니다. Reading and Writing 54문항 64분, Math 44문항 70분입니다. 각 영역은 두 모듈로 나뉘고, 첫 모듈 결과에 따라 두 번째 모듈 난이도가 달라집니다. 총점은 400점에서 1600점입니다.</p><p class="ko">노벨프렙에서는 Mick Woo 선생님과 Mitchell 선생님이 Reading and Writing을, 김윤수 선생님이 Math를 담당합니다. 방학 특강과 시험 있는 달 수업을 운영하며, 실전 모의고사와 오답 분석을 함께 합니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p><p class="ko"><a href="https://blog.naver.com/ssprep0821/224503351729" target="_blank" rel="noopener">2026-27 SAT 시험 일정, 한국 응시 날짜 보기</a></p></div></div></details>
 <details class="course-cat" open><summary>Sciences</summary><div class="grid"><div class="card course"><h3>AP Chemistry</h3><p>Introductory college chemistry: atomic structure, bonding, reactions, kinetics, equilibrium, acids and bases, and thermodynamics.</p><p class="ko">원자 구조, 결합, 반응, 반응 속도, 평형, 산과 염기, 열역학을 다루는 대학 기초 화학입니다.</p><p class="badges"><span class="badge">Hybrid Digital</span><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
@@ -138,9 +136,15 @@ a{color:#0f2a4a}
 <details class="course-cat"><summary>노벨프렙 수업·상담 (AP 외)</summary><div class="grid"><div class="card course"><h3>Honors · IB · IGCSE Chemistry</h3><p>School chemistry courses taught by the director, aligned with each school&#x27;s curriculum.</p><p class="ko">학교 교육과정에 맞춰 원장이 직접 가르치는 화학 수업입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
 <div class="card course"><h3>ACT Reading · English</h3><p>ACT reading and English preparation with a teacher who has taught SAT and ACT reading and writing since 2009.</p><p class="ko">2009년부터 SAT·ACT 읽기와 쓰기를 가르쳐 온 강사의 ACT 수업입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
 <div class="card course"><h3>AMC</h3><p>Competition math preparation beyond the school curriculum.</p><p class="ko">학교 범위를 넘는 경시 수학 준비 수업입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
-<div class="card course"><h3>미국대학 입시 컨설팅 · Essay 첨삭</h3><p>College list, application strategy, and essay feedback from teachers who have taught AP History and college application courses.</p><p class="ko">대학 선정, 지원 전략, 에세이 첨삭을 AP History와 대학 지원 수업을 가르쳐 온 강사가 맡습니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
+<div class="card course"><h3>미국대학 입시 컨설팅</h3><p>College list, application strategy, and essay feedback from teachers who have taught AP History and college application courses.</p><p class="ko">대학 선정, 지원 전략, 에세이 첨삭을 AP History와 대학 지원 수업을 가르쳐 온 강사가 맡습니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div>
 <div class="card course"><h3>Nobel Novel Club (NNC)</h3><p>Reading Newbery Medal winners together, discussing and writing about each book.</p><p class="ko">Newbery Medal 수상작을 함께 읽고 토론하고 쓰는 북클럽입니다.</p><p class="badges"><a class="badge taught" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">수업 상담 가능</a></p></div></div></details>
 
+<h3 style="margin-top:36px;color:#0f2a4a">학생이 풀고, 원장이 채점합니다</h3>
+<p class="lead">학생이 푼 시험지를 원장이 직접 채점하고, 틀린 이유를 표시해 돌려줍니다.</p>
+<div class="photos">
+<img src="images/graded1.png" alt="원장이 채점한 학생 시험지" style="height:auto">
+<img src="images/graded2.png" alt="원장이 채점한 학생 시험지" style="height:auto">
+</div>
 </section>
 
 <section id="sat">
@@ -163,7 +167,7 @@ a{color:#0f2a4a}
 <div class="card"><h3>Steve Kim</h3><p>미국대학 입시 컨설팅, Essay 첨삭, AP History를 담당합니다. Georgetown University School of Foreign Service 졸업, magna cum laude.</p></div>
 </div>
 <h3 style="margin-top:28px;color:#0f2a4a">하는 일</h3>
-<ul class="steps"><li>대학 선정</li><li>원서 작성</li><li>EC(교외활동) 방향</li><li>미국 대학 지원 과정 전체</li></ul>
+<ul class="steps"><li>대학 선정</li><li>원서 작성 (에세이 첨삭 포함)</li><li>EC(교외활동) 방향</li><li>미국 대학 지원 과정 전체</li></ul>
 <h3 style="margin-top:28px;color:#0f2a4a">과정</h3>
 <ol class="steps">
 <li><strong>상담</strong> — 학년, 학교, 성적, 목표 확인</li>
@@ -231,11 +235,15 @@ a{color:#0f2a4a}
 <li>E** — UC Irvine</li>
 <li>J** — Harvard University (Medical School)</li>
 </ul>
-</section>
 
-<section id="essay">
-<h2>Essay Feedback<span class="ko">Steve 선생님의 Essay 첨삭</span></h2>
-<p class="lead">미국대학 입시 컨설팅과 essay·writing 첨삭은 Steve Kim 선생님이 맡습니다. Georgetown University School of Foreign Service를 magna cum laude로 졸업했고, AP History와 대학 지원 수업을 가르쳐 왔습니다. 학생이 쓴 글을 한 줄씩 고치고, 어떻게 다시 써야 하는지까지 표시해 돌려줍니다.</p>
+<h3 style="margin-top:36px;color:#0f2a4a">AP 5점 점수 화면</h3>
+<p class="lead">학생 이름과 학교 이름은 지웠습니다. AP Chemistry 5점과 AP Calculus BC 5점, 실제 점수 화면입니다.</p>
+<div class="evidence">
+<figure><img src="images/ap-chemistry-5.jpg" alt="AP Chemistry 5점 점수 화면" loading="lazy"><figcaption>AP Chemistry 5점 (Calculus AB Subscore 5)</figcaption></figure>
+<figure><img src="images/ap-calculus-bc-5.jpg" alt="AP Calculus BC 5점 점수 화면" loading="lazy"><figcaption>2024 AP Calculus BC 5점 (Calculus AB Subscore 5)</figcaption></figure>
+</div>
+<h3 style="margin-top:36px;color:#0f2a4a">에세이·답안 첨삭</h3>
+<p class="lead">컨설팅 과정에서 학생이 쓴 글을 한 줄씩 고치고, 어떻게 다시 써야 하는지까지 표시해 돌려줍니다.</p>
 <div class="evidence">
 <figure><img src="images/essay-writing.jpg" alt="Writing essay 첨삭" loading="lazy"><figcaption>Writing essay 첨삭</figcaption></figure>
 <figure><img src="images/essay-frq.jpg" alt="AP FRQ 답안 첨삭" loading="lazy"><figcaption>AP FRQ 답안 첨삭</figcaption></figure>
@@ -243,15 +251,12 @@ a{color:#0f2a4a}
 </div>
 </section>
 
-<section id="nnc">
-<h2>Nobel Novel Club<span class="ko">영어 원서 읽기 북클럽</span></h2>
-<p class="lead">Newbery Medal 수상작을 읽고, 분석하고, 토론하는 북클럽입니다. 영어 원서 읽기를 수상작 목록에서 골라 시작합니다. Novels를 SparkNotes와 함께 읽고, CNN 10 Student News로 듣기와 토론을 이어 갑니다.</p>
-<figure class="booklist"><img src="images/newbery-list.jpg" alt="Newbery Medal 수상작 독서 목록" loading="lazy"><figcaption>Newbery Medal 수상작 독서 목록 (1980-2012)</figcaption></figure>
-<p class="lead">참여 방법은 전화 010-9789-0820 또는 카카오톡에서 '노벨학원'을 검색해 문의해 주세요.</p>
-</section>
+
+
+
 
 <section id="teachers">
-<h2>How We Teach · Our Teachers<span class="ko">수업 방식 · 강사 소개</span></h2>
+<h2>Our Teachers<span class="ko">강사 소개</span></h2>
 <p class="lead">노벨프렙의 AP Chemistry 수업은 화학 석사, 25년 경력의 김상준 원장이 직접 맡습니다. 다른 선생님에게 넘기지 않습니다. 대면·온라인, 그룹·1:1 수업 모두 가능합니다.</p>
 <div class="grid">
 <div class="card"><h3>개념부터 문제까지</h3><p>Unit별 개념 정리와 모의고사로 시험 형식에 익숙해지도록 수업합니다.</p></div>
@@ -281,29 +286,35 @@ a{color:#0f2a4a}
 </div>
 </section>
 
-<section id="evidence">
-<h2>Evidence · Latest News<span class="ko">실제 증거 · 최신 소식</span></h2>
-<p class="lead">학생 이름과 학교 이름은 지웠습니다. AP Chemistry 5점과 AP Calculus BC 5점, 실제 점수 화면입니다.</p>
-<div class="evidence">
-<figure><img src="images/ap-chemistry-5.jpg" alt="AP Chemistry 5점 점수 화면" loading="lazy"><figcaption>AP Chemistry 5점 (Calculus AB Subscore 5)</figcaption></figure>
-<figure><img src="images/ap-calculus-bc-5.jpg" alt="AP Calculus BC 5점 점수 화면" loading="lazy"><figcaption>2024 AP Calculus BC 5점 (Calculus AB Subscore 5)</figcaption></figure>
-</div>
-<h3 style="margin-top:36px;color:#0f2a4a">학생이 풀고, 원장이 채점합니다</h3>
-<p class="lead">학생이 푼 시험지를 원장이 직접 채점하고, 틀린 이유를 표시해 돌려줍니다.</p>
-<div class="photos">
-<img src="images/graded1.png" alt="원장이 채점한 학생 시험지" style="height:auto">
-<img src="images/graded2.png" alt="원장이 채점한 학생 시험지" style="height:auto">
-</div>
-<h3 style="margin-top:36px;color:#0f2a4a">학원 모습</h3>
+<section id="nnc">
+<h2>Nobel Novel Club<span class="ko">영어 원서 읽기 북클럽</span></h2>
+<p class="lead">Newbery Medal 수상작을 읽고, 분석하고, 토론하는 북클럽입니다. 영어 원서 읽기를 수상작 목록에서 골라 시작합니다. Novels를 SparkNotes와 함께 읽고, CNN 10 Student News로 듣기와 토론을 이어 갑니다.</p>
+<figure class="booklist"><img src="images/newbery-list.jpg" alt="Newbery Medal 수상작 독서 목록" loading="lazy"><figcaption>Newbery Medal 수상작 독서 목록 (1980-2012)</figcaption></figure>
+<p class="lead">참여 방법은 전화 010-9789-0820 또는 카카오톡에서 '노벨학원'을 검색해 문의해 주세요.</p>
+</section>
+
+<section class="cta" id="contact"><div class="inner">
+<h2>Contact<span class="ko">학원 위치</span></h2>
+<p class="lead">상담은 예약제입니다. 전화 상담은 매일 09:00–22:00 가능합니다.</p>
+<p style="margin-top:10px">상담 전에 학년, 학교, 희망 과목, 목표 시험 일정을 알려주시면 더 정확히 안내해 드립니다.</p>
+<p style="margin-top:10px">대면·온라인, 그룹·1:1 수업 모두 가능합니다.</p>
+<a class="btn" href="tel:01097890820">전화 상담 010-9789-0820</a>
+<a class="btn alt" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">카카오톡에서 '노벨학원' 검색</a>
+<p style="margin-top:18px"><a href="https://map.naver.com/p/search/%EB%85%B8%EB%B2%A8%20%ED%94%84%EB%A0%99%20SAT%20AP%20%ED%95%99%EC%9B%90" target="_blank" rel="noopener" style="color:#fff">서울 강남구 논현로 404 정안빌딩 3층 303호 (지도에서 보기)</a></p>
+<p style="margin-top:10px"><a href="https://blog.naver.com/ssprep0821" target="_blank" rel="noopener" style="color:#fff">블로그에서 수업·입시 정보 보기</a></p>
+<h3 style="margin-top:36px;color:#fff;color:#0f2a4a">학원 모습</h3>
 <div class="photos">
 <img src="images/model.jpg" alt="분자 모형">
 <img src="images/classroom.jpg" alt="강의실">
 <img src="images/consult.jpg" alt="상담실">
 </div>
-<h3 style="margin-top:36px;color:#0f2a4a">최신 소식</h3>
+</div></section>
+
+<section id="news">
+<h2>Latest News<span class="ko">최신 소식</span></h2>
 <div class="news">
 <div><h3>미국대학 입시 상담</h3><ul>
-<li><a href="#essay">Steve 선생님 Essay 첨삭 안내</a><span class="date">2026-12-29</span></li>
+<li><a href="#consulting">미국대학 입시 컨설팅 안내</a><span class="date">2026-12-29</span></li>
 <li><a href="#nnc">Nobel Novel Club (NNC) 안내</a><span class="date">2026-12-29</span></li>
 <li><a href="https://blog.naver.com/ssprep0821/223573279453" target="_blank" rel="noopener">NobelPrep 강사 소개</a><span class="date">2026-12-29</span></li>
 </ul></div>
@@ -314,22 +325,11 @@ a{color:#0f2a4a}
 </ul></div>
 <div><h3>AP 수업</h3><ul>
 <li><a href="#teachers">AP Chemistry 원장 직강 안내</a><span class="date">2026-12-28</span></li>
-<li><a href="#evidence">AP 5점, 실제 점수표</a><span class="date">2026-12-29</span></li>
+<li><a href="#consulting">AP 5점, 실제 점수표</a><span class="date">2026-12-29</span></li>
 <li><a href="#courses">AP 전 과목 안내</a><span class="date">2026-12-30</span></li>
 </ul></div>
 </div>
 </section>
-
-<section class="cta" id="contact"><div class="inner">
-<h2>Contact<span class="ko">상담 안내 · 학원 위치</span></h2>
-<p class="lead">상담은 예약제입니다. 전화 상담은 매일 09:00–22:00 가능합니다.</p>
-<p style="margin-top:10px">상담 전에 학년, 학교, 희망 과목, 목표 시험 일정을 알려주시면 더 정확히 안내해 드립니다.</p>
-<p style="margin-top:10px">대면·온라인, 그룹·1:1 수업 모두 가능합니다.</p>
-<a class="btn" href="tel:01097890820">전화 상담 010-9789-0820</a>
-<a class="btn alt" href="https://pf.kakao.com/_JxmrFX" target="_blank" rel="noopener">카카오톡에서 '노벨학원' 검색</a>
-<p style="margin-top:18px"><a href="https://map.naver.com/p/search/%EB%85%B8%EB%B2%A8%20%ED%94%84%EB%A0%99%20SAT%20AP%20%ED%95%99%EC%9B%90" target="_blank" rel="noopener" style="color:#fff">서울 강남구 논현로 404 정안빌딩 3층 303호 (지도에서 보기)</a></p>
-<p style="margin-top:10px"><a href="https://blog.naver.com/ssprep0821" target="_blank" rel="noopener" style="color:#fff">블로그에서 수업·입시 정보 보기</a></p>
-</div></section>
 
 <footer>
 노벨프렙 (노벨 학원)<br>
