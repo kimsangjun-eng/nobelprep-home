@@ -88,17 +88,25 @@ footer a{color:#0f2a4a}
  .slide.score-pair .score-pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 12px 76px;align-content:center}
  .slide.score-pair img{width:100%;height:100%;max-width:none;max-height:225px;object-fit:contain}
 }
+
+/* audit fixes 2027-01-01 pm */
+.fixed{z-index:50}
+@media(max-width:760px){
+ .nav{mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);padding-right:40px}
+ .timetable-wrap{overflow-x:auto}
+ table.timetable td:nth-child(3),table.timetable td:nth-child(5){white-space:nowrap;word-break:normal;overflow-wrap:normal}
+}
 </style>
 </head>
 <body>
 <nav class="nav">
 <a href="/">홈</a>
-<a href="courses.html">GPA·AP 프로그램</a>
-<a href="sat.html">SAT·ACT 프로그램</a>
-<a href="consulting.html">미국대학 입시 컨설팅</a>
-<a href="teachers.html">강사 소개</a>
-<a href="nnc.html">Nobel Novel Club</a>
-<a href="contact.html">학원 위치</a>
+<a href="/courses.html">GPA·AP 프로그램</a>
+<a href="/sat.html">SAT·ACT 프로그램</a>
+<a href="/consulting.html">미국대학 입시 컨설팅</a>
+<a href="/teachers.html">강사 소개</a>
+<a href="/nnc.html">Nobel Novel Club</a>
+<a href="/contact.html">학원 위치</a>
 </nav>
 <section>
 <h1>Page Not Found<span class="ko">페이지를 찾을 수 없습니다</span></h1>
