@@ -110,6 +110,14 @@ footer a{color:#0f2a4a}
 .course-filter button{flex:0 0 auto;font:inherit;font-weight:700;font-size:14px;color:#0f2a4a;background:#fff;border:1.5px solid #0f2a4a;border-radius:999px;padding:8px 16px;cursor:pointer}
 .course-filter button[aria-pressed="true"]{background:#0f2a4a;color:#fff}
 .course-cat[hidden]{display:none}
+
+/* audit fixes 2027-01-01 pm */
+.fixed{z-index:50}
+@media(max-width:760px){
+ .nav{mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);padding-right:40px}
+ .timetable-wrap{overflow-x:auto}
+ table.timetable td:nth-child(3),table.timetable td:nth-child(5){white-space:nowrap;word-break:normal;overflow-wrap:normal}
+}
 </style>
 </head>
 <body>
