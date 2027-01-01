@@ -91,11 +91,27 @@ a{color:#0f2a4a}
 .dots{position:absolute;left:0;right:0;bottom:72px;display:flex;justify-content:center;gap:8px;z-index:2}
 .dots button{width:11px;height:11px;border-radius:50%;border:2px solid #fff;background:transparent;cursor:pointer;padding:0}
 .dots button.on{background:#fff}
+
+/* mobile fixes 2027-01-01 */
+footer a{color:#0f2a4a}
+@media(max-width:760px){
+ .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:8px}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a{flex:0 0 auto;white-space:nowrap}
+ .timetable-wrap,.compare-wrap{overflow-x:visible}
+ table.timetable,table.compare{min-width:0;width:100%;font-size:12.5px;line-height:1.45}
+ table.timetable th,table.compare th{padding:8px 6px;white-space:normal}
+ table.timetable td,table.compare td{padding:8px 6px;word-break:keep-all;overflow-wrap:anywhere}
+ table.compare td:first-child{white-space:normal}
+ .slider{height:560px}
+ .slide.score-pair .score-pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 12px 76px;align-content:center}
+ .slide.score-pair img{width:100%;height:100%;max-width:none;max-height:225px;object-fit:contain}
+}
 </style>
 </head>
 <body>
 <nav class="nav">
-<a href="index.html">홈</a>
+<a href="/">홈</a>
 <a href="courses.html">GPA·AP 프로그램</a>
 <a href="sat.html">SAT·ACT 프로그램</a>
 <a href="consulting.html">미국대학 입시 컨설팅</a>
@@ -123,26 +139,26 @@ a{color:#0f2a4a}
 <h2>Latest News<span class="ko">최신 소식</span></h2>
 <div class="news">
 <div><h3>미국대학 입시 상담</h3><ul>
-<li><a href="consulting.html">미국대학 입시 컨설팅 안내</a><span class="date">2026-12-29</span></li>
-<li><a href="nnc.html">Nobel Novel Club (NNC) 안내</a><span class="date">2026-12-29</span></li>
-<li><a href="https://blog.naver.com/ssprep0821/223573279453" target="_blank" rel="noopener">노벨프렙 강사 소개</a><span class="date">2026-12-29</span></li>
+<li><a href="consulting.html">미국대학 입시 컨설팅 안내</a></li>
+<li><a href="nnc.html">Nobel Novel Club (NNC) 안내</a></li>
+<li><a href="https://blog.naver.com/ssprep0821/223573279453" target="_blank" rel="noopener">노벨프렙 강사 소개</a></li>
 </ul></div>
 <div><h3>SAT 수업</h3><ul>
 <li><a href="https://blog.naver.com/ssprep0821/224503351729" target="_blank" rel="noopener">2026-27 SAT 시험 일정, 한국 응시 날짜</a><span class="date">2026-12-04</span></li>
-<li><a href="sat.html">SAT·ACT 프로그램 안내</a><span class="date">2026-12-30</span></li>
-<li><a href="contact.html">SAT 수업 상담 안내</a><span class="date">상시</span></li>
+<li><a href="sat.html">SAT·ACT 프로그램 안내</a></li>
+<li><a href="contact.html">SAT 수업 상담 안내</a></li>
 </ul></div>
 <div><h3>AP 수업</h3><ul>
-<li><a href="teachers.html">AP Chemistry 원장 직강 안내</a><span class="date">2026-12-28</span></li>
-<li><a href="courses.html">AP 5점, 실제 점수표</a><span class="date">2026-12-29</span></li>
-<li><a href="courses.html">AP 전 과목 안내</a><span class="date">2026-12-30</span></li>
+<li><a href="teachers.html">김상준 원장·강사 소개</a></li>
+<li><a href="courses.html">AP 5점, 실제 점수표</a></li>
+<li><a href="courses.html">AP 전 과목 안내</a></li>
 </ul></div>
 </div>
 </section>
 <footer>
 노벨프렙 (노벨 학원)<br>
-서울 강남구 논현로 404 정안빌딩 3층 303호<br>
-전화 010-9789-0820 · 인스타그램 @nobel_prep
+서울 강남구 논현로 404 정안빌딩 3층 303호 (역삼동)<br>
+전화 010-9789-0820 · 인스타그램 <a href="https://www.instagram.com/nobel_prep" target="_blank" rel="noopener">@nobel_prep</a>
 </footer>
 
 <div class="fixed">
