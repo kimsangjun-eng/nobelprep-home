@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SAT·ACT 프로그램 | 노벨프렙</title>
-<meta name="description" content="노벨프렙 SAT·ACT 프로그램. 봄·여름·겨울방학 SAT 특강 시간표와 SAT·ACT 비교를 안내합니다.">
+<meta name="description" content="노벨프렙 SAT·ACT 프로그램. 겨울방학 SAT 특강 시간표와 SAT·ACT 비교를 안내합니다.">
 <link rel="canonical" href="https://nobelprep.org/sat.html">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="노벨프렙">
 <meta property="og:title" content="SAT·ACT 프로그램 | 노벨프렙">
-<meta property="og:description" content="노벨프렙 SAT·ACT 프로그램. 봄·여름·겨울방학 SAT 특강 시간표와 SAT·ACT 비교를 안내합니다.">
+<meta property="og:description" content="노벨프렙 SAT·ACT 프로그램. 겨울방학 SAT 특강 시간표와 SAT·ACT 비교를 안내합니다.">
 <meta property="og:url" content="https://nobelprep.org/sat.html">
 <meta property="og:image" content="https://nobelprep.org/images/og-image.png">
 <style>
@@ -100,6 +100,14 @@ footer a{color:#0f2a4a}
  .slide.score-pair .score-pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 12px 76px;align-content:center}
  .slide.score-pair img{width:100%;height:100%;max-width:none;max-height:225px;object-fit:contain}
 }
+
+/* audit fixes 2027-01-01 pm */
+.fixed{z-index:50}
+@media(max-width:760px){
+ .nav{mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);padding-right:40px}
+ .timetable-wrap{overflow-x:auto}
+ table.timetable td:nth-child(3),table.timetable td:nth-child(5){white-space:nowrap;word-break:normal;overflow-wrap:normal}
+}
 </style>
 </head>
 <body>
@@ -153,7 +161,7 @@ footer a{color:#0f2a4a}
 <tr><th>구분</th><th>SAT</th><th>ACT</th></tr>
 <tr><td>구성</td><td>Reading and Writing, Math</td><td>English, Math, Reading, Science(선택), Writing(선택)</td></tr>
 <tr><td>문항·시간</td><td>Reading and Writing 54문항 64분, Math 44문항 70분</td><td>English 50문항 35분, Math 45문항 50분, Reading 36문항 40분, Science(선택) 40문항 40분</td></tr>
-<tr><td>방식</td><td>디지털 적응형, 모듈별 난이도 조정</td><td>과목별 시험, 문항 수는 현장에서 출제되는 문항 포함</td></tr>
+<tr><td>방식</td><td>디지털 적응형, 모듈별 난이도 조정</td><td>과목별 시험, 문항 수에는 채점되지 않는 시범 문항이 포함됩니다</td></tr>
 <tr><td>점수</td><td>400~1600점</td><td>과목별 1~36점. 종합점수(Composite)는 English·Math·Reading 평균을 반올림한 1~36점이며, 선택 Science는 종합점수에 들어가지 않습니다.</td></tr>
 <tr><td>맞는 학생</td><td>짧은 지문과 수학 비중이 높은 시험이 맞는 학생</td><td>빠른 속도와 과학 자료 해석이 맞는 학생</td></tr>
 </table></div>
