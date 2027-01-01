@@ -84,11 +84,27 @@ table.compare th{background:#0f2a4a;color:#fff;text-align:left;padding:16px 20px
 table.compare td{padding:16px 20px;border-top:1px solid #e3e8f0;vertical-align:top;word-break:keep-all}
 table.compare td:first-child{font-weight:700;color:#0f2a4a;white-space:nowrap;background:#f4f7fb}
 table.compare tr:nth-child(even) td:not(:first-child){background:#fbfcfe}
+
+/* mobile fixes 2027-01-01 */
+footer a{color:#0f2a4a}
+@media(max-width:760px){
+ .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:8px}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a{flex:0 0 auto;white-space:nowrap}
+ .timetable-wrap,.compare-wrap{overflow-x:visible}
+ table.timetable,table.compare{min-width:0;width:100%;font-size:12.5px;line-height:1.45}
+ table.timetable th,table.compare th{padding:8px 6px;white-space:normal}
+ table.timetable td,table.compare td{padding:8px 6px;word-break:keep-all;overflow-wrap:anywhere}
+ table.compare td:first-child{white-space:normal}
+ .slider{height:560px}
+ .slide.score-pair .score-pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 12px 76px;align-content:center}
+ .slide.score-pair img{width:100%;height:100%;max-width:none;max-height:225px;object-fit:contain}
+}
 </style>
 </head>
 <body>
 <nav class="nav">
-<a href="index.html">홈</a>
+<a href="/">홈</a>
 <a href="courses.html">GPA·AP 프로그램</a>
 <a href="sat.html">SAT·ACT 프로그램</a>
 <a href="consulting.html">미국대학 입시 컨설팅</a>
@@ -134,18 +150,18 @@ table.compare tr:nth-child(even) td:not(:first-child){background:#fbfcfe}
 <h2>SAT vs ACT<span class="ko">SAT와 ACT 비교</span></h2>
 <div class="compare-wrap"><table class="compare">
 <tr><th>구분</th><th>SAT</th><th>ACT</th></tr>
-<tr><td>구성</td><td>Reading and Writing, Math</td><td>English, Math, Reading, Science(선택)</td></tr>
-<tr><td>문항·시간</td><td>Reading and Writing 54문항 64분, Math 44문항 70분</td><td>과목별로 나뉘어 응시</td></tr>
-<tr><td>방식</td><td>디지털 적응형, 모듈별 난이도 조정</td><td>과목별 시험</td></tr>
-<tr><td>점수</td><td>400~1600점</td><td>1~36점</td></tr>
+<tr><td>구성</td><td>Reading and Writing, Math</td><td>English, Math, Reading, Science(선택), Writing(선택)</td></tr>
+<tr><td>문항·시간</td><td>Reading and Writing 54문항 64분, Math 44문항 70분</td><td>English 50문항 35분, Math 45문항 50분, Reading 36문항 40분, Science(선택) 40문항 40분</td></tr>
+<tr><td>방식</td><td>디지털 적응형, 모듈별 난이도 조정</td><td>과목별 시험, 문항 수는 현장에서 출제되는 문항 포함</td></tr>
+<tr><td>점수</td><td>400~1600점</td><td>과목별 1~36점. 종합점수(Composite)는 English·Math·Reading 평균을 반올림한 1~36점이며, 선택 Science는 종합점수에 들어가지 않습니다.</td></tr>
 <tr><td>맞는 학생</td><td>짧은 지문과 수학 비중이 높은 시험이 맞는 학생</td><td>빠른 속도와 과학 자료 해석이 맞는 학생</td></tr>
 </table></div>
 <p class="lead">두 시험 모두 미국대학 입시에 쓰입니다. 어느 시험이 맞는지는 진단 후 상담에서 정합니다.</p>
 </section>
 <footer>
 노벨프렙 (노벨 학원)<br>
-서울 강남구 논현로 404 정안빌딩 3층 303호<br>
-전화 010-9789-0820 · 인스타그램 @nobel_prep
+서울 강남구 논현로 404 정안빌딩 3층 303호 (역삼동)<br>
+전화 010-9789-0820 · 인스타그램 <a href="https://www.instagram.com/nobel_prep" target="_blank" rel="noopener">@nobel_prep</a>
 </footer>
 </body>
 </html>
