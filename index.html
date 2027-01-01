@@ -120,6 +120,14 @@ footer a{color:#0f2a4a}
 .year-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px;margin-top:20px}
 .year-card .when{font-weight:700;color:#0f2a4a;font-size:15px}
 .year-card h3{margin-top:4px}
+
+/* audit fixes 2027-01-01 pm */
+.fixed{z-index:50}
+@media(max-width:760px){
+ .nav{mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);padding-right:40px}
+ .timetable-wrap{overflow-x:auto}
+ table.timetable td:nth-child(3),table.timetable td:nth-child(5){white-space:nowrap;word-break:normal;overflow-wrap:normal}
+}
 </style>
 </head>
 <body>
@@ -174,12 +182,12 @@ footer a{color:#0f2a4a}
 <div class="card"><span class="step-num">2</span><h3>진단</h3><p>학생의 현재 수준과 목표 시험 일정을 확인합니다. 진행 방식은 상담에서 안내합니다.</p></div>
 <div class="card"><span class="step-num">3</span><h3>반 편성</h3><p>진단 결과를 바탕으로 수업 방향과 반 편성을 정합니다.</p></div>
 <div class="card"><span class="step-num">4</span><h3>수업</h3><p>대면·온라인, 그룹·1:1 수업이 가능합니다. AP Chemistry는 원장이 직접 가르칩니다.</p></div>
-<div class="card"><span class="step-num">5</span><h3>채점·피드백</h3><p>수업 전 30분 Quiz를 원장이 직접 채점하고, 틀린 이유를 표시해 다음 수업에 반영합니다.</p></div>
+<div class="card"><span class="step-num">5</span><h3>채점·피드백</h3><p>채점 결과와 오답 피드백을 다음 수업에 반영합니다.</p></div>
 </div>
 </section>
 <section id="reviews">
-<h2>Reviews<span class="ko">학생·학부모 후기</span></h2>
-<div class="review-empty"><p>후기는 준비 중입니다. 네이버 플레이스에 남겨 주신 리뷰는 아래에서 보실 수 있습니다.</p><a class="review-btn" href="https://naver.me/IFgyb0eY" target="_blank" rel="noopener">네이버 리뷰 보기</a></div>
+<h2>Reviews<span class="ko">네이버 플레이스 리뷰</span></h2>
+<div class="review-empty"><p>네이버 플레이스에 남겨 주신 리뷰는 아래에서 보실 수 있습니다.</p><a class="review-btn" href="https://naver.me/IFgyb0eY" target="_blank" rel="noopener">네이버 리뷰 보기</a></div>
 </section>
 <section id="news">
 <h2>Latest News<span class="ko">최신 소식</span></h2>
