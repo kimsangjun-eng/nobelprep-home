@@ -72,11 +72,27 @@ footer{text-align:center;padding:34px 20px 110px;color:#5b6b82;font-size:14px}
 .fixed a{flex:1;text-align:center;padding:16px;color:#fff;text-decoration:none;font-weight:700}
 .fixed a:last-child{background:#fff;color:#0f2a4a;border-top:1px solid #0f2a4a}
 a{color:#0f2a4a}
+
+/* mobile fixes 2027-01-01 */
+footer a{color:#0f2a4a}
+@media(max-width:760px){
+ .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:8px}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a{flex:0 0 auto;white-space:nowrap}
+ .timetable-wrap,.compare-wrap{overflow-x:visible}
+ table.timetable,table.compare{min-width:0;width:100%;font-size:12.5px;line-height:1.45}
+ table.timetable th,table.compare th{padding:8px 6px;white-space:normal}
+ table.timetable td,table.compare td{padding:8px 6px;word-break:keep-all;overflow-wrap:anywhere}
+ table.compare td:first-child{white-space:normal}
+ .slider{height:560px}
+ .slide.score-pair .score-pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 12px 76px;align-content:center}
+ .slide.score-pair img{width:100%;height:100%;max-width:none;max-height:225px;object-fit:contain}
+}
 </style>
 </head>
 <body>
 <nav class="nav">
-<a href="index.html">홈</a>
+<a href="/">홈</a>
 <a href="courses.html">GPA·AP 프로그램</a>
 <a href="sat.html">SAT·ACT 프로그램</a>
 <a href="consulting.html">미국대학 입시 컨설팅</a>
@@ -88,12 +104,12 @@ a{color:#0f2a4a}
 <h1>Nobel Novel Club<span class="ko">영어 원서 읽기 북클럽</span></h1>
 <p class="lead">Newbery Medal 수상작을 읽고, 분석하고, 토론하는 북클럽입니다. 영어 원서 읽기를 수상작 목록에서 골라 시작합니다. Novels를 SparkNotes와 함께 읽고, CNN 10 Student News로 듣기와 토론을 이어 갑니다.</p>
 <figure class="booklist"><img src="images/newbery-list.jpg" alt="Newbery Medal 수상작 독서 목록" loading="lazy"><figcaption>Newbery Medal 수상작 독서 목록 (1980-2012)</figcaption></figure>
-<p class="lead">참여 방법은 전화 010-9789-0820 또는 카카오톡에서 '노벨학원'을 검색해 문의해 주세요.</p>
+<h2 style="margin-top:36px">Recent Winners<span class="ko">최근 Newbery Medal 수상작 (2013–2026)</span></h2><ul class="steps"><li>2026 <em>All the Blues in the Sky</em> — Renée Watson</li><li>2025 <em>The First State of Being</em> — Erin Entrada Kelly</li><li>2024 <em>The Eyes and the Impossible</em> — Dave Eggers</li><li>2023 <em>Freewater</em> — Amina Luqman-Dawson</li><li>2022 <em>The Last Cuentista</em> — Donna Barba Higuera</li><li>2021 <em>When You Trap a Tiger</em> — Tae Keller</li><li>2020 <em>New Kid</em> — Jerry Craft</li><li>2019 <em>Merci Suárez Changes Gears</em> — Meg Medina</li><li>2018 <em>Hello, Universe</em> — Erin Entrada Kelly</li><li>2017 <em>The Girl Who Drank the Moon</em> — Kelly Barnhill</li><li>2016 <em>Last Stop on Market Street</em> — Matt de la Peña</li><li>2015 <em>The Crossover</em> — Kwame Alexander</li><li>2014 <em>Flora &amp; Ulysses: The Illuminated Adventures</em> — Kate DiCamillo</li><li>2013 <em>The One and Only Ivan</em> — Katherine Applegate</li></ul><p class="lead">참여 방법은 전화 010-9789-0820 또는 카카오톡에서 '노벨학원'을 검색해 문의해 주세요.</p>
 </section>
 <footer>
 노벨프렙 (노벨 학원)<br>
-서울 강남구 논현로 404 정안빌딩 3층 303호<br>
-전화 010-9789-0820 · 인스타그램 @nobel_prep
+서울 강남구 논현로 404 정안빌딩 3층 303호 (역삼동)<br>
+전화 010-9789-0820 · 인스타그램 <a href="https://www.instagram.com/nobel_prep" target="_blank" rel="noopener">@nobel_prep</a>
 </footer>
 
 <div class="fixed">
