@@ -72,11 +72,27 @@ footer{text-align:center;padding:34px 20px 110px;color:#5b6b82;font-size:14px}
 .fixed a{flex:1;text-align:center;padding:16px;color:#fff;text-decoration:none;font-weight:700}
 .fixed a:last-child{background:#fff;color:#0f2a4a;border-top:1px solid #0f2a4a}
 a{color:#0f2a4a}
+
+/* mobile fixes 2027-01-01 */
+footer a{color:#0f2a4a}
+@media(max-width:760px){
+ .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:8px}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a{flex:0 0 auto;white-space:nowrap}
+ .timetable-wrap,.compare-wrap{overflow-x:visible}
+ table.timetable,table.compare{min-width:0;width:100%;font-size:12.5px;line-height:1.45}
+ table.timetable th,table.compare th{padding:8px 6px;white-space:normal}
+ table.timetable td,table.compare td{padding:8px 6px;word-break:keep-all;overflow-wrap:anywhere}
+ table.compare td:first-child{white-space:normal}
+ .slider{height:560px}
+ .slide.score-pair .score-pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 12px 76px;align-content:center}
+ .slide.score-pair img{width:100%;height:100%;max-width:none;max-height:225px;object-fit:contain}
+}
 </style>
 </head>
 <body>
 <nav class="nav">
-<a href="index.html">홈</a>
+<a href="/">홈</a>
 <a href="courses.html">GPA·AP 프로그램</a>
 <a href="sat.html">SAT·ACT 프로그램</a>
 <a href="consulting.html">미국대학 입시 컨설팅</a>
@@ -93,9 +109,9 @@ a{color:#0f2a4a}
 <div class="card"><h3>채점과 오답 정리</h3><p>학생이 푼 시험지를 직접 채점하고, 틀린 이유를 표시해 돌려줍니다.</p></div>
 </div>
 <div class="lead">
-<p>모든 과목을 한곳에서 다 다루려 하지도 않습니다. 대신 저희가 정말 잘 가르칠 수 있는 과목에만 집중합니다.</p>
-<p style="margin-top:12px">저희 강사들은 모두 본인의 담당 과목 하나만을 최소 15년에서 20년 이상 꾸준히 가르쳐 온 베테랑입니다.</p>
-<p style="margin-top:12px">시기나 수요에 따라 여러 과목을 번갈아 맡는 방식이 아니라, 긴 시간 한 과목만 깊이 파고들며 쌓아 올린 ‘진짜 과목 전문가’들이 수업을 책임집니다.</p>
+<p>저희는 담당 분야에 집중합니다. 정말 잘 가르칠 수 있는 과목에 힘을 모읍니다.</p>
+<p style="margin-top:12px">저희 강사들은 모두 본인의 담당 분야를 최소 15년에서 20년 이상 꾸준히 가르쳐 온 베테랑입니다.</p>
+<p style="margin-top:12px">시기나 수요에 따라 여러 과목을 번갈아 맡는 방식이 아니라, 긴 시간 담당 분야를 깊이 파고들며 쌓아 올린 ‘진짜 과목 전문가’들이 수업을 책임집니다.</p>
 <p style="margin-top:12px">그 시간만큼 저희만이 가진 분명한 강점이 있습니다.</p>
 </div>
 <div class="grid">
@@ -103,12 +119,12 @@ a{color:#0f2a4a}
 <div class="card"><h3>세월이 쌓아 만든 방대한 수업 자료</h3><p>단기간에 급하게 만든 자료가 아니라, 15~20년 동안 수업을 거치며 다듬고 축적한 자체 자료가 있습니다. 학생 수준과 필요에 맞춰 바로 꺼내 쓸 수 있는 자료의 깊이가 다릅니다.</p></div>
 <div class="card"><h3>최상위권 국제반·해외 보딩스쿨 지도 경험</h3><p>해외 탑 보딩스쿨 학생들부터 국내 용인외대부고, 민사고, 청심국제고 등 국제반 학생들까지 다양한 최상위권 학생들을 직접 가르쳐 온 경험이 있습니다. 학교별·과정별 특성과 학생의 눈높이를 정확히 알고 지도합니다.</p></div>
 </div>
-<p class="lead">저희는 ‘모든 과목을 다 하는 큰 학원’이나 ‘트렌디함을 앞세우는 학원’은 아닙니다. 대신 맡은 과목만큼은 누구보다 오래, 깊이 고민해 온 전문가들이 처음부터 끝까지 책임지고 가르치는 학원입니다.</p>
+<p class="lead">저희는 ‘트렌디함을 앞세우는 학원’은 아닙니다. 대신 맡은 분야만큼은 누구보다 오래, 깊이 고민해 온 전문가들이 처음부터 끝까지 책임지고 가르치는 학원입니다.</p>
 <div class="grid">
 <div class="card"><h3>김상준 원장 — Chemistry</h3><p>화학 석사, 25년 경력. AP Chemistry, Honors Chemistry, IB Chemistry, IGCSE Chemistry를 원장이 직접 가르칩니다.</p></div>
 <div class="card"><h3>Mitchell — SAT · AP English · 컨설팅</h3><p>SAT Reading/Writing, AP English Language and Composition, AP English Literature and Composition, 미국대학 입시 컨설팅을 담당합니다.</p></div>
-<div class="card"><h3>Steve Kim — 컨설팅 · Essay 첨삭 · AP History</h3><p>Georgetown University School of Foreign Service 국제경제학 전공, magna cum laude. 미국대학 입시 컨설팅, essay·writing 첨삭, AP US Government와 History를 담당합니다.</p></div>
-<div class="card"><h3>Mick Woo — SAT · ACT Reading/Writing</h3><p>Brown University 생화학 전공. 2009년부터 SAT Reading/Writing을 가르쳐 왔습니다.</p></div>
+<div class="card"><h3>Steve Kim — 컨설팅 · Essay 첨삭 · AP History · AP Economics</h3><p>Georgetown University School of Foreign Service 국제경제학 전공, magna cum laude. 미국대학 입시 컨설팅, essay·writing 첨삭, AP US Government와 History, AP Microeconomics, AP Macroeconomics를 담당합니다.</p></div>
+<div class="card"><h3>Mick Woo — SAT · ACT English·Reading</h3><p>Brown University 생화학 전공. 2009년부터 SAT Reading/Writing을 가르쳐 왔습니다.</p></div>
 <div class="card"><h3>Jonathan McClelland — SAT · AP English · AP History</h3><p>University of South Carolina 역사·영어 전공. SAT Reading/Writing, AP English, AP US History, AP World History를 담당합니다.</p></div>
 <div class="card"><h3>김윤수 — Math · Physics</h3><p>고려대학교 기계공학과 졸업. AP Precalculus, AP Calculus AB/BC, AP Statistics, AP Physics 1, IB Math, IGCSE Math, SAT Math, AMC를 담당합니다.</p></div>
 <div class="card"><h3>정상진 부원장 — Physics</h3><p>AP Physics 1, 2, C, IB Physics, IGCSE Physics를 담당합니다.</p></div>
@@ -116,8 +132,8 @@ a{color:#0f2a4a}
 </section>
 <footer>
 노벨프렙 (노벨 학원)<br>
-서울 강남구 논현로 404 정안빌딩 3층 303호<br>
-전화 010-9789-0820 · 인스타그램 @nobel_prep
+서울 강남구 논현로 404 정안빌딩 3층 303호 (역삼동)<br>
+전화 010-9789-0820 · 인스타그램 <a href="https://www.instagram.com/nobel_prep" target="_blank" rel="noopener">@nobel_prep</a>
 </footer>
 
 <div class="fixed">
