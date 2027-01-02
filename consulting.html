@@ -68,9 +68,9 @@ figcaption{text-align:center;color:#5b6b82;font-size:14px;margin-top:8px}
 .btn{display:inline-block;margin:10px 6px 0;padding:14px 28px;border-radius:999px;background:#fff;color:#0f2a4a;font-weight:700;text-decoration:none;border:2px solid #fff}
 .btn.alt{background:#0f2a4a;color:#fff;border:2px solid #fff}
 footer{text-align:center;padding:34px 20px 110px;color:#5b6b82;font-size:14px}
-.fixed{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0f2a4a}
-.fixed a{flex:1;text-align:center;padding:16px;color:#fff;text-decoration:none;font-weight:700}
-.fixed a:last-child{background:#fff;color:#0f2a4a;border-top:1px solid #0f2a4a}
+.fixed{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;padding:8px;background:#0f2a4a;box-sizing:border-box}
+.fixed a{flex:1;text-align:center;padding:12px 4px;color:#fff;text-decoration:none;font-weight:700;border:1.5px solid rgba(255,255,255,.9);border-radius:999px;box-sizing:border-box}
+.fixed a:last-child{background:#fff;color:#0f2a4a;border-color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.35)}
 a{color:#0f2a4a}
 
 /* mobile fixes 2027-01-01 */
@@ -92,7 +92,10 @@ footer a{color:#0f2a4a}
 /* audit fixes 2027-01-01 pm */
 .fixed{z-index:50}
 @media(max-width:760px){
- .nav{mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);padding-right:40px}
+ .nav{padding:8px 6px 5px;gap:0;scroll-padding-left:6px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.55) transparent}
+ .nav::-webkit-scrollbar{display:block;height:3px}
+ .nav::-webkit-scrollbar-thumb{background:rgba(255,255,255,.55);border-radius:999px}
+ .nav a{font-size:12.5px;padding:6px 5px;scroll-snap-align:start}
  .timetable-wrap{overflow-x:auto}
  table.timetable td:nth-child(3),table.timetable td:nth-child(5){white-space:nowrap;word-break:normal;overflow-wrap:normal}
 }
@@ -180,9 +183,9 @@ footer a{color:#0f2a4a}
 <li>H** — Cornell University (Early)</li>
 <li>J** — NYU Stern</li>
 <li>H** — New York University</li>
-<li>G** — UCLA, University of Illinois - Urbana Champaign</li>
+<li>G** — UCLA, University of Illinois, Urbana Champaign</li>
 <li>Y** — UC San Diego</li>
-<li>H** — Pennsylvania State University - University Park</li>
+<li>H** — Pennsylvania State University, University Park</li>
 <li>J** — Boston University</li>
 <li>Y** — Purdue University</li>
 <li>Y** — UC Santa Barbara</li>
@@ -195,7 +198,7 @@ footer a{color:#0f2a4a}
 <li>H** — Carnegie Mellon University</li>
 <li>H** — Emory University</li>
 <li>S** — University of Michigan, Ann Arbor</li>
-<li>D** — Pennsylvania State University - University Park</li>
+<li>D** — Pennsylvania State University, University Park</li>
 <li>C** — UC Davis</li>
 <li>J** — Georgia Tech</li>
 <li>G** — University of Pennsylvania</li>
@@ -205,7 +208,7 @@ footer a{color:#0f2a4a}
 <li>J** — Columbia University (Early)</li>
 <li>G** — UC Irvine</li>
 <li>J** — Grinnell College (Early)</li>
-<li>B** — University of Illinois - Urbana Champaign</li>
+<li>B** — University of Illinois, Urbana Champaign</li>
 <li>H** — New York University (Graduate)</li>
 <li>Y** — Harvard University (Graduate), University of Pennsylvania (Graduate)</li>
 <li>S** — Ross Business School, University of Michigan, Ann Arbor</li>
