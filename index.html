@@ -69,9 +69,9 @@ figcaption{text-align:center;color:#5b6b82;font-size:14px;margin-top:8px}
 .btn{display:inline-block;margin:10px 6px 0;padding:14px 28px;border-radius:999px;background:#fff;color:#0f2a4a;font-weight:700;text-decoration:none;border:2px solid #fff}
 .btn.alt{background:#0f2a4a;color:#fff;border:2px solid #fff}
 footer{text-align:center;padding:34px 20px 110px;color:#5b6b82;font-size:14px}
-.fixed{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0f2a4a}
-.fixed a{flex:1;text-align:center;padding:16px;color:#fff;text-decoration:none;font-weight:700}
-.fixed a:last-child{background:#fff;color:#0f2a4a;border-top:1px solid #0f2a4a}
+.fixed{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;padding:8px;background:#0f2a4a;box-sizing:border-box}
+.fixed a{flex:1;text-align:center;padding:12px 4px;color:#fff;text-decoration:none;font-weight:700;border:1.5px solid rgba(255,255,255,.9);border-radius:999px;box-sizing:border-box}
+.fixed a:last-child{background:#fff;color:#0f2a4a;border-color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.35)}
 a{color:#0f2a4a}
 
 .slider{position:relative;width:100vw;max-width:100%;height:clamp(300px,52vw,620px);overflow:hidden;background:#0f2a4a}
@@ -122,7 +122,10 @@ footer a{color:#0f2a4a}
 /* audit fixes 2027-01-01 pm */
 .fixed{z-index:50}
 @media(max-width:760px){
- .nav{mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);padding-right:40px}
+ .nav{padding:8px 6px 5px;gap:0;scroll-padding-left:6px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.55) transparent}
+ .nav::-webkit-scrollbar{display:block;height:3px}
+ .nav::-webkit-scrollbar-thumb{background:rgba(255,255,255,.55);border-radius:999px}
+ .nav a{font-size:12.5px;padding:6px 5px;scroll-snap-align:start}
  .timetable-wrap{overflow-x:auto}
  table.timetable td:nth-child(3),table.timetable td:nth-child(5){white-space:nowrap;word-break:normal;overflow-wrap:normal}
 }
